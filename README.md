@@ -10,7 +10,7 @@ This is a FastAPI-based backend for conducting intelligent interviews using an L
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/imakshat47/Intervu.AI
+git clone https://github.com/Shivani3333/Intervu.AI
 cd interview-agent
 ```
 1. Create a Virtual Environment
